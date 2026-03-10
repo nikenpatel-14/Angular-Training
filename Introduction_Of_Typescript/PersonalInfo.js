@@ -1,11 +1,11 @@
 var Person = {
-    firstName: "John",
-    lastName: "Doe",
-    age: 30,
+    firstName: "Niken",
+    lastName: "Patel",
+    age: 20,
     contactNumbers: ["1234567890", "0987654321"],
-    city: "New York",
-    pincode: 10001,
-    street: "123 Main St",
+    city: "Mehsana",
+    pincode: 384002,
+    street: "55,shayona park",
     getFullName: function () {
         return this.firstName + " " + this.lastName;
     },
